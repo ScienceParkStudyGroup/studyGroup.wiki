@@ -1,5 +1,4 @@
-# Welcome to the studyGroup tentative plannning for next semester.
-Some ideas for next semester's sessions. Sessions take place on Tuesdays at 5pm. 
+Some dates and themes for next semester's sessions (based on the September annual poll). Sessions take place on Tuesdays at 5pm. 
 
 ## Planning (January - June 2018) - 13 workshops
 * January 9th: spatial data - Szofia
