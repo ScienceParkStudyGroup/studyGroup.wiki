@@ -56,5 +56,5 @@ Mapping coordinates on a map.
 Definitions. Building a database in R using RSQLite. Databases using Python. Common operations (join, select).
 
 10. **(Good) Research Data Management**
+
 What's the meaning of the FAIR acronym. FAIR tools. Saving and archiving research data. Short-term / long-term storage solutions.
-Invite 
