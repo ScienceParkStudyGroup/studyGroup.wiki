@@ -1,8 +1,8 @@
 Some dates and themes for next semester's sessions (based on the September annual poll). Sessions take place on Tuesdays at 5pm. 
 
 ## Planning (January - June 2018) - 13 workshops
-* January 9th: Spatial data - Szofia
-* January 23rd: Looping (Shell/Python/) - Carlos
+* January 9th: building CWL workflows (Common Workflow Language) - Pim
+* January 23rd: Looping (Shell/Python/R) - Zsofia?
 * February 6th: Linear modelling part I - Emiel
 * February 20th: Functional programming part I - Who?
 * March 6th: RNA-Seq analysis with Kallisto/Sleuth - Marc
