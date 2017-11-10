@@ -4,14 +4,14 @@ Some dates and themes for next semester's sessions (based on the September annua
 * January 9th: building CWL workflows (Common Workflow Language) - Pim
 * January 23rd: Looping (Shell/Python/R) - Zsofia?
 * February 6th: Linear modelling part I - Emiel
-* February 20th: Functional programming part I - Who?
-* March 6th: RNA-Seq analysis with Kallisto/Sleuth - Marc
+* February 20th: Functional programming part I - Pietro?
+* March 6th: tba - who? 
 * March 20th: Linear modelling part II - Emiel 
 * April 3rd: Git and Github part I - Carlos  
-* April 17th: Functional programming part II - Who?
+* April 17th: Functional programming part II - Like?
 * May 1st: Git and Github part II - Carlos
 * May 15th: Good Data Research Data Management - Marc
-* May 29th: tba - who?
+* May 29th: RNA-Seq analysis with Kallisto/Sleuth - Marc
 * June 12th: tba - who?
 * June 26th: Building genomic pipelines with Snakemake - Marc
 
