@@ -10,7 +10,7 @@ Some dates and themes for next semester's sessions (based on the September annua
 * April 3rd: Git and Github part I - Carlos  
 * April 17th: Functional programming part II - Like?
 * May 1st: Git and Github part II - Carlos
-* May 15th: Good Data Research Data Management - Marc
+* May 15th: Good Data Research Data Management - Christine Staiger 
 * May 29th: RNA-Seq analysis with Kallisto/Sleuth - Marc
 * June 12th: tba - who?
 * June 26th: Building genomic pipelines with Snakemake - Marc
