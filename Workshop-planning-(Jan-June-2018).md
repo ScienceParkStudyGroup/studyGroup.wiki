@@ -2,7 +2,7 @@ Some dates and themes for next semester's sessions (based on the September annua
 
 ## Planning (January - June 2018) - 13 workshops
 * January 9th: building CWL workflows (Common Workflow Language) - Pim
-* January 23rd: Looping (Shell/Python/R) - Zsofia?
+* January 23rd: Looping (Shell/Python/R) - Zsofia (I will do this section I am thinking on the specific topic)
 * February 6th: Linear modelling part I - Emiel
 * February 20th: Functional programming part I - Pietro?
 * March 6th: tba - who? 
