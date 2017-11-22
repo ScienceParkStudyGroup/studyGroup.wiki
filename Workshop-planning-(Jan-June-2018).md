@@ -2,7 +2,7 @@ Some dates and themes for next semester's sessions (based on the September annua
 
 ## Planning (January - June 2018) - 13 workshops
 * January 9th: building CWL workflows (Common Workflow Language) - Pim
-* January 23rd: Looping (Shell/Python/R) - Zsofia (I will do this section I am thinking on the specific topic -- Handling databases within Python/R is still available?)
+* January 23rd: Handling databases with Python and R -- Zsofia
 * February 6th: Linear modelling part I - Emiel
 * February 20th: Functional programming part I - Pietro?
 * March 6th: tba - who? 
@@ -13,9 +13,9 @@ Some dates and themes for next semester's sessions (based on the September annua
 * May 15th: Good Data Research Data Management - Christine Staiger 
 * May 29th: RNA-Seq analysis with Kallisto/Sleuth - Marc
 * June 12th: tba - who?
-* June 26th: Building genomic pipelines with Snakemake - Marc
+* June 26th: tba - who?
 
-## Themed sessions
+## Propositions for themed sessions
 1. **Functional programming: making functions (R and Python) - 2 sessions**
 
   Why? How? Best practises
