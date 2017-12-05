@@ -20,8 +20,7 @@
   * advertise Hacky Hours
   * introduce new members
   * make the pairing between people
-* Python lesson coordinator?
-* R lesson coordinator?
+* Workshop/lesson planning: Python, R, Shell, other? 
 
 # Possible role distribution
 1. Community manager / coordinator: Marc 
