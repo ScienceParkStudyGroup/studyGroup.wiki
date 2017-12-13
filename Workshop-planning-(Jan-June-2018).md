@@ -3,9 +3,9 @@ Some dates and themes for next semester's sessions (based on the September annua
 ## Planning (January - June 2018) - 13 workshops
 * January 9th: building CWL workflows (Common Workflow Language) - Pim
 * January 23rd: Handling databases with Python and R -- Zsofia
-* February 6th: Linear modelling part I - Emiel
+* February 6th: who?
 * February 20th: Functional programming part I - Pietro?
-* March 6th: tba - who? 
+* March 6th: Linear modelling part I - Emiel 
 * March 20th: Linear modelling part II - Emiel 
 * April 3rd: Git and Github part I - Carlos  
 * April 17th: Functional programming part II - Like?
