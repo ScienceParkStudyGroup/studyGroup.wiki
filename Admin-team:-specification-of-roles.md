@@ -6,25 +6,29 @@
 * Website admin: 
   * Updates the website for events
   * Add new members of the SG
-  * Checks that lessons are available online
+  * Verify that lessons/hacky hours are displayed on the website
 * Advertisements: 
-  * Advertise events (mails, posters, announcements at seminars)
-  * Makes surveys to ask what is needed to the students/members of the SG
+  * Advertise lessons/hacky hours (mails, posters, announcements at seminars)
   * Add events on the website
-* Treasurer? 
 * Coordinator with teaching tracks: 
   * Green Life Sciences
   * Minor programmeren
-  * Coordination of teaching events?
+  * Others?
 * Hacky Hour organiser:
-  * advertise Hacky Hours
-  * introduce new members
-  * make the pairing between people
+  * Appoints at least 2 core team members to be present (shared custody)
+  * (gently) introduce new members
+  * make the pairing between people for co-working
+  * eventually comes up with a theme
+* Opinion pollsters (1 for IBED, 1 for SILS)
+  * Collect user requests
+  * Makes online survey
+  * Check that lessons more or less fit user expectations
 * Workshop/lesson planning: Python, R, Shell, other? 
 
 # Possible role distribution
 1. Community manager / coordinator: Marc 
-2. Hacky Hour coordinators: Emiel & Pietro
+2. Hacky Hour organiser: Emiel 
 3. Coordinator with teaching: Like
 4. Website admin: Zsofia 
 5. Advertisements & mailing list: Joeri
+6. Opinion pollsters: Susanne & Pietro
