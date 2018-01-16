@@ -2,18 +2,18 @@ Some dates and themes for next semester's sessions (based on the September annua
 
 ## Planning (January - June 2018) - 13 workshops
 * January 9th: building CWL workflows (Common Workflow Language) - Pim
-* January 23rd: Handling databases with Python and R - Zsofia
-* February 6th: Exploratory data analysis with R - Joeri/Pietro
-* February 20th: Functional programming - Like
-* March 6th: Simple and multiple linear regressions - Emiel 
-* March 20th: Machine Learning - Marc/Pietro
-* April 3rd: Git and Github - Carlos/Mateusz  
-* April 17th: Theme - Susanne
-* May 1st: Experimental design - Emiel?
+* January 23rd: (demo) Handling databases with Python - Zsofia
+* February 6th: (practical) Exploratory data analysis with R - Joeri/Pietro
+* February 20th: (demo/practical) RNA-Seq analysis - Marc
+* March 6th: (practical) Simple and multiple linear regressions - Emiel 
+* March 20th: (practical) Git and Github - Carlos/Mateusz  (no branch - 1 person)
+* April 3rd: (demo/practical) Comparative genomics (Circos) - Like   
+* April 17th: 
+* May 1st: Experimental design - Marc/Emiel
 * May 15th: Research Data Management - Christine Staiger 
-* May 29th: RNA-Seq analysis - Marc
-* June 12th: tba - who?
-* June 26th: tba - who?
+* May 29th: Machine Learning applications (R/Python) - Marc/Pietro/Zsofia
+* June 12th: Spatial data visualisation - Zsofia 
+* June 26th: Theme (metabarcoding?) - Susanne
 
 ## Propositions for themed sessions
 1. Functional programming: making functions (R and Python) - 2 sessions
