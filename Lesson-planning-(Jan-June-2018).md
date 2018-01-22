@@ -6,7 +6,7 @@ Some dates and themes for next semester's sessions (based on the September annua
 * February 6th: (practical) Exploratory data analysis with R - Joeri/Pietro
 * February 20th: (demo/practical) RNA-Seq analysis - Marc
 * March 6th: (practical) Simple and multiple linear regressions - Emiel 
-* March 20th: (practical) Git and Github - Carlos/Mateusz  (no branch - 1 person)
+* March 20th: (practical) Git and Github - Carlos/Mateusz  (Carlos confirmed - Mateusz maybe)
 * April 3rd: (demo/practical) Comparative genomics (Circos) - Like   
 * April 17th: 
 * May 1st: Experimental design - Marc/Emiel
