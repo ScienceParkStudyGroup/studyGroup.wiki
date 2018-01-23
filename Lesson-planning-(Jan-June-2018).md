@@ -3,7 +3,7 @@ Some dates and themes for next semester's sessions (based on the September annua
 ## Planning (January - June 2018) - 13 workshops
 * January 9th: building CWL workflows (Common Workflow Language) - Pim
 * January 23rd: (demo) Handling databases with Python - Zsofia
-* February 6th: (practical) Exploratory data analysis with R - Joeri/Pietro
+* February 6th: (practical) Exploratory data analysis with R - Joeri/Marc
 * February 20th: (demo/practical) RNA-Seq analysis - Marc
 * March 6th: (practical) Simple and multiple linear regressions - Emiel 
 * March 20th: (practical) Git and Github - Carlos/Mateusz  (Carlos confirmed - Mateusz maybe)
