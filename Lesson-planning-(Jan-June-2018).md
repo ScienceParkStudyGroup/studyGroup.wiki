@@ -8,7 +8,7 @@ Some dates and themes for next semester's sessions (based on the September annua
 * March 6th: (practical) Simple and multiple linear regressions - Emiel 
 * March 20th: (practical) Git and Github - Carlos/Mateusz  (Carlos confirmed - Mateusz maybe)
 * April 3rd: (demo/practical) Comparative genomics (Circos) - Like   
-* April 17th: 
+* April 17th:(enlightenment) The PI data workshop: Data Stewardship, Research Data Management - Mateusz
 * May 1st: Experimental design - Marc/Emiel
 * May 15th: Research Data Management - Christine Staiger 
 * May 29th: Machine Learning applications (R/Python) - Marc/Pietro/Zsofia
