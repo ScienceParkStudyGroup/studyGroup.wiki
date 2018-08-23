@@ -1,0 +1,50 @@
+# 2018-2019 Study Group kick-start meeting 
+
+Here's a small note to prepare the kick-start meeting for the new academic year (2018-2019) of the Study Group.
+
+## Goals of the meeting 
+1. Expose the goals, values, members' duties and positive outcomes of the Study Group. 
+2. Build the first "executive team" of motivated individuals that will pilot the Study Group during the academic year. 
+3. Nominate one or more Study Group Leaders for the first academic semester (September - December): explain what needs to be done. 
+4. Plan the next meeting of the executive team.
+
+## What is a Study Group? Why is it important?  
+A Study Group is a regular, in-person, informal meet-up where people get together to learn to code and to explore open research practice-- strategies for maximizing the quality and impact of your research. Coding skills in particular are increasingly important in data-rich research environments, but many of us don’t have formal training in computer science... and the tools and technologies we need are all constantly changing. Study Groups are peer-to-peer learning environments for skill-sharing, idea discovery, community support, and collaboration.
+
+## Values
+* **Open Science:** promoting easy free access to code, datasets and other developped tools. Open Science is simply good and robust science.
+* **Collaboration**: no one knows it all so collaborating is the key to make better science especially regarding data analysis.
+* **Scientific quality and curiosity**: as data-intensive science is moving at a fast pace, it is important to remain demanding and curious about new developments in one field whether that might be bioinformatic or statistics.
+* **Gender balance**: the community should be balanced as much as possible in terms of gender. More women were programmers 30 years ago than today although programming has never been more easy than now. [More info at Girl Develop It!](https://www.girldevelopit.com/)  
+* **Democracy**: the process of decision making should be as transparent and democratic as possible. Every member should have one voice and decisions should be reached by consensus as much as possible.
+* **Respect**: everyone willing to participate is welcome, independently of age, background and ethnicity as long as that person abides by the core value of the Study Group & Data Clinic community.
+* **Empowering people through education and support**: an important goal of the community is to enable people rather than do the work for them. Thus, training and support! 
+ 
+Find out more here: http://www.mgalland.info/community-organization/
+
+## Membership requirements
+From last year experience, it seems reasonable that every member:
+* **leads two sessions a year:** can be a demo session, hands-on lesson, open discussion, invitation of an expert in the field to present/show his work in scientific programming ("expert in single-cell RNA-Seq for instance").   
+* and/or **leads the Study Group for at semester**: see roles of the Study Group leaders below:
+* and/or **organize one special event a year**: think about an afternoon on image analysis techniques, advanced Python programming, etc.
+
+## Roles of the Study Group Leaders
+* **Outreach and communications**: publicize each of the group’s meetings and events.
+* **Logistics and event coordination**: as you organize group meetings and events;
+* **Strategy and planning**: as you create a schedule and plan for your group over a semester or year, and tweak that plan to respond to the needs of your group.
+* **Teaching**: as you prepare some of the materials and facilitate skill-sharing sessions for your group.
+* **Community-building**: as you find ways to invite new members in and expand your group.
+* **Mentoring**: as you create a group that leverages the skills and abilities of all members in co-teaching, co-facilitating, and co-organizing. – in other words, you get lots of help!
+
+More info here: http://www.mgalland.info/leading-roles/
+
+# Communication channels from last year
+1. [Slack](https://slack.com/features): check the scienceparkstudygroup group.
+2. Mailing list
+3. In-person contacts!
+
+# Next meeting
+* List topics of interest for the first semester (October - December).
+* Who leads these sessions?  
+* When is this meeting taking place? 
+* Where is this meeting taking place? 
