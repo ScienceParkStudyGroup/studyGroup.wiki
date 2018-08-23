@@ -1,5 +1,3 @@
-# 2018-2019 Study Group kick-start meeting 
-
 Here's a small note to prepare the kick-start meeting for the new academic year (2018-2019) of the Study Group.
 
 ## Goals of the meeting 
