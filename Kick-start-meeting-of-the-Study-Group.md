@@ -1,4 +1,4 @@
-Here's a small note to prepare the kick-start meeting for the new academic year (2018-2019) of the Study Group.
+Here's a small note to prepare the kick-start meeting for the new academic year (2018-2019) of the Study Group.  
 Please pick a date using the Doodle poll: https://doodle.com/poll/g8s4n8k97us6sidv 
 
 ## Goals of the meeting 
