@@ -61,11 +61,11 @@ Please read it at least once so you can enforce it if broken during a session.
 ## Subscribe to the Slack channel 
 [Slack](https://slack.com/features): check the scienceparkstudygroup group.
 
-## Plan the next meeting
+# Next meeting
 * List topics of interest for the first semester (October - December).
 * Who leads these sessions?  
 * When is this meeting taking place? 
 * Where is this meeting taking place? 
 
-## Role assignment 
+Role assignment 
 Think about possible roles that you'd like to take as a member (see above "Roles of the Study Group members")
