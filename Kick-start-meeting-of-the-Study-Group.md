@@ -33,7 +33,7 @@ From last year experience, it seems reasonable that every member:
 * and/or **leads the Study Group for at semester**: see roles of the Study Group leaders below:
 * and/or **organize one special event a year**: think about an afternoon on image analysis techniques, advanced Python programming, etc.
 
-## Roles of the Study Group Leaders
+## Roles of the Study Group members
 * **Outreach and communications**: publicize each of the group’s meetings and events.
 * **Logistics and event coordination**: as you organize group meetings and events;
 * **Strategy and planning**: as you create a schedule and plan for your group over a semester or year, and tweak that plan to respond to the needs of your group.
@@ -43,7 +43,7 @@ From last year experience, it seems reasonable that every member:
 
 More info here: http://www.mgalland.info/leading-roles/
 
-# What do you need to do:
+# What you need to do:
 
 ## Subscribe to the Slack channel 
 [Slack](https://slack.com/features): check the scienceparkstudygroup group.
@@ -53,3 +53,5 @@ More info here: http://www.mgalland.info/leading-roles/
 * Who leads these sessions?  
 * When is this meeting taking place? 
 * Where is this meeting taking place? 
+
+## Think about possible roles that you'd like to take as a member (see above "Roles of the Study Group members")
