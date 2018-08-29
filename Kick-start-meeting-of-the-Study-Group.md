@@ -2,10 +2,16 @@ Here's a small note to prepare the kick-start meeting for the new academic year 
 Please pick a date using the Doodle poll: https://doodle.com/poll/g8s4n8k97us6sidv 
 
 ## Goals of the meeting 
-1. Expose the goals, values, members' duties and positive outcomes of the Study Group. 
+1. Expose the goals of the Study Group: 
+- improve code and software quality produced at SILS and IBED
+- build a community of (computational) biologists
+- support SILS/IBED members on code-related issues
+- improve coding skills and career perspectives
+- stay updated in scientific field that moves forward rapidly e.g. bioinformatics. 
+2. Explicit the values, members responsibilities and last year experience of the Study Group
 2. Build the first "executive team" of motivated individuals that will pilot the Study Group during the academic year. 
 3. Nominate one or more Study Group Leaders for the first academic semester (September - December): explain what needs to be done. 
-4. Plan the next meeting of the executive team.
+4. Plan the next meeting of the executive team: demonstrate the use of Slack + Google Calendar.
 
 ## What is a Study Group? Why is it important?  
 A Study Group is a regular, in-person, informal meet-up where people get together to learn to code and to explore open research practice-- strategies for maximizing the quality and impact of your research. Coding skills in particular are increasingly important in data-rich research environments, but many of us don’t have formal training in computer science... and the tools and technologies we need are all constantly changing. Study Groups are peer-to-peer learning environments for skill-sharing, idea discovery, community support, and collaboration.
