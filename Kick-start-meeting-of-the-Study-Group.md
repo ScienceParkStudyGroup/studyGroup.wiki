@@ -43,12 +43,12 @@ From last year experience, it seems reasonable that every member:
 
 More info here: http://www.mgalland.info/leading-roles/
 
-# Communication channels from last year
-1. [Slack](https://slack.com/features): check the scienceparkstudygroup group.
-2. Mailing list
-3. In-person contacts!
+# What do you need to do:
 
-# Next meeting
+## Subscribe to the Slack channel 
+[Slack](https://slack.com/features): check the scienceparkstudygroup group.
+
+## Plan the next meeting
 * List topics of interest for the first semester (October - December).
 * Who leads these sessions?  
 * When is this meeting taking place? 
