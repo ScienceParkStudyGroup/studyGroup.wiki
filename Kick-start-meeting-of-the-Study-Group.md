@@ -45,6 +45,15 @@ More info here: http://www.mgalland.info/leading-roles/
 
 # What you need to do:
 
+## Appoint a Study Group leader for the first semester
+Among you, nominate one SG leader that will make sure things get done and help to coordinate activities.
+
+## How decision will be 
+
+## Read the Code of Conduct
+For now, the Code of Conduct is that of the Carpentries Foundation: https://docs.carpentries.org/topic_folders/policies/code-of-conduct.html  
+Please read it at least once so you can enforce it if broken during a session.
+
 ## Subscribe to the Slack channel 
 [Slack](https://slack.com/features): check the scienceparkstudygroup group.
 
@@ -54,4 +63,5 @@ More info here: http://www.mgalland.info/leading-roles/
 * When is this meeting taking place? 
 * Where is this meeting taking place? 
 
-## Think about possible roles that you'd like to take as a member (see above "Roles of the Study Group members")
+## Role assignment 
+Think about possible roles that you'd like to take as a member (see above "Roles of the Study Group members")
