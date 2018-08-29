@@ -48,7 +48,11 @@ More info here: http://www.mgalland.info/leading-roles/
 ## Appoint a Study Group leader for the first semester
 Among you, nominate one SG leader that will make sure things get done and help to coordinate activities.
 
-## How decision will be 
+## How decision will be made
+It is better to have explicitly decided how to make decisions. Various decision making processes are possible:
+* consensus: we discuss decisions until we come up to a consensus
+* majority: with a vote
+* leader: he/she makes decisions for the time that he/she is appointed.
 
 ## Read the Code of Conduct
 For now, the Code of Conduct is that of the Carpentries Foundation: https://docs.carpentries.org/topic_folders/policies/code-of-conduct.html  
