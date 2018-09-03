@@ -1,26 +1,29 @@
 Here's a small note to prepare the kick-start meeting for the new academic year (2018-2019) of the Study Group.  
 Please pick a date using the Doodle poll: https://doodle.com/poll/g8s4n8k97us6sidv 
 
-## Goals of the meeting in one sentence
+## Meeting agenda 
+### In one sentence
 Explicit the Study Group missions/values and build a core team of Study Group executive members.
 
-### Study Group 
-1. Missions of the Study Group: 
+### In more details
+1. Describe the missions of the Study Group: 
+2. Explicit the values, members responsibilities and last year experience of the Study Group
+3. Build the first "executive team" of motivated individuals that will pilot the Study Group during the academic year. 
+4. Nominate one Study Group Leader for the first academic semester (September - December): explain what needs to be done. 
+5. Plan the next meeting of the executive team: demonstrate the use of Slack + Google Calendar.
+
+# What is a Study Group? Why is it important?  
+A Study Group is a regular, in-person, informal meet-up where people get together to learn to code and to explore open research practice-- strategies for maximizing the quality and impact of your research. Coding skills in particular are increasingly important in data-rich research environments, but many of us don’t have formal training in computer science... and the tools and technologies we need are all constantly changing.   
+**Study Groups are peer-to-peer learning environments for skill-sharing, idea discovery, community support, and collaboration.**
+
+# Study Group missions
 - improve code and software quality produced at SILS and IBED
 - build a community of (computational) biologists
 - support SILS/IBED members in scientific programming (bioinformatics, Python, statistics, data visualisation, etc.) 
 - improve coding skills and career perspectives
 - stay updated in scientific field that moves forward rapidly e.g. bioinformatics. 
-2. Explicit the values, members responsibilities and last year experience of the Study Group
-2. Build the first "executive team" of motivated individuals that will pilot the Study Group during the academic year. 
-3. Nominate one or more Study Group Leaders for the first academic semester (September - December): explain what needs to be done. 
-4. Plan the next meeting of the executive team: demonstrate the use of Slack + Google Calendar.
 
-## What is a Study Group? Why is it important?  
-A Study Group is a regular, in-person, informal meet-up where people get together to learn to code and to explore open research practice-- strategies for maximizing the quality and impact of your research. Coding skills in particular are increasingly important in data-rich research environments, but many of us don’t have formal training in computer science... and the tools and technologies we need are all constantly changing.   
-**Study Groups are peer-to-peer learning environments for skill-sharing, idea discovery, community support, and collaboration.**
-
-## Values
+# Study Group values
 * **Open Science:** promoting easy free access to code, datasets and other developped tools. Open Science is simply good and robust science.
 * **Collaboration**: no one knows it all so collaborating is the key to make better science especially regarding data analysis.
 * **Scientific quality and curiosity**: as data-intensive science is moving at a fast pace, it is important to remain demanding and curious about new developments in one field whether that might be bioinformatic or statistics.
@@ -31,7 +34,8 @@ A Study Group is a regular, in-person, informal meet-up where people get togethe
  
 Find out more here: http://www.mgalland.info/community-organization/
 
-## Membership requirements
+# Study Group membership 
+## Requirements
 From last year experience, it seems reasonable that every member:
 * **leads two sessions a year:** can be a demo session, hands-on lesson, open discussion, invitation of an expert in the field to present/show his work in scientific programming ("expert in single-cell RNA-Seq for instance").   
 * and/or **leads the Study Group for at semester**: see roles of the Study Group leaders below:
@@ -47,12 +51,12 @@ From last year experience, it seems reasonable that every member:
 
 More info here: http://www.mgalland.info/leading-roles/
 
-# What you need to do:
+# What you members need to decide:
 
 ## Appoint a Study Group leader for the first semester
 Among you, nominate one SG leader that will make sure things get done and help to coordinate activities.
 
-## How decision will be made
+## Explicit how decision will be reached
 It is better to have explicitly decided how to make decisions. Various decision making processes are possible:
 * consensus: we discuss decisions until we come up to a consensus
 * majority: with a vote
