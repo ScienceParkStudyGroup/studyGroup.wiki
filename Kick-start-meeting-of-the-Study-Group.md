@@ -1,11 +1,14 @@
 Here's a small note to prepare the kick-start meeting for the new academic year (2018-2019) of the Study Group.  
 Please pick a date using the Doodle poll: https://doodle.com/poll/g8s4n8k97us6sidv 
 
-## Goals of the meeting 
-1. Expose the goals of the Study Group: 
+## Goals of the meeting in one sentence
+Explicit the Study Group missions/values and build a core team of Study Group executive members.
+
+### Study Group 
+1. Missions of the Study Group: 
 - improve code and software quality produced at SILS and IBED
 - build a community of (computational) biologists
-- support SILS/IBED members on code-related issues
+- support SILS/IBED members in scientific programming (bioinformatics, Python, statistics, data visualisation, etc.) 
 - improve coding skills and career perspectives
 - stay updated in scientific field that moves forward rapidly e.g. bioinformatics. 
 2. Explicit the values, members responsibilities and last year experience of the Study Group
@@ -14,7 +17,8 @@ Please pick a date using the Doodle poll: https://doodle.com/poll/g8s4n8k97us6si
 4. Plan the next meeting of the executive team: demonstrate the use of Slack + Google Calendar.
 
 ## What is a Study Group? Why is it important?  
-A Study Group is a regular, in-person, informal meet-up where people get together to learn to code and to explore open research practice-- strategies for maximizing the quality and impact of your research. Coding skills in particular are increasingly important in data-rich research environments, but many of us don’t have formal training in computer science... and the tools and technologies we need are all constantly changing. Study Groups are peer-to-peer learning environments for skill-sharing, idea discovery, community support, and collaboration.
+A Study Group is a regular, in-person, informal meet-up where people get together to learn to code and to explore open research practice-- strategies for maximizing the quality and impact of your research. Coding skills in particular are increasingly important in data-rich research environments, but many of us don’t have formal training in computer science... and the tools and technologies we need are all constantly changing.   
+**Study Groups are peer-to-peer learning environments for skill-sharing, idea discovery, community support, and collaboration.**
 
 ## Values
 * **Open Science:** promoting easy free access to code, datasets and other developped tools. Open Science is simply good and robust science.
@@ -61,11 +65,9 @@ Please read it at least once so you can enforce it if broken during a session.
 ## Subscribe to the Slack channel 
 [Slack](https://slack.com/features): check the scienceparkstudygroup group.
 
-# Next meeting
+# Propositions for next meeting's agenda
 * List topics of interest for the first semester (October - December).
 * Who leads these sessions?  
 * When is this meeting taking place? 
 * Where is this meeting taking place? 
-
-Role assignment 
-Think about possible roles that you'd like to take as a member (see above "Roles of the Study Group members")
+* Role assignment: think about possible roles that you'd like to take as a member (see above "Roles of the Study Group members")
