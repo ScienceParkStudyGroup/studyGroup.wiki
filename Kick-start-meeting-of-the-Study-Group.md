@@ -27,7 +27,7 @@ A Study Group is a regular, in-person, informal meet-up where people get togethe
 * **Open Science:** promoting easy free access to code, datasets and other developped tools. Open Science is simply good and robust science.
 * **Collaboration**: no one knows it all so collaborating is the key to make better science especially regarding data analysis.
 * **Scientific quality and curiosity**: as data-intensive science is moving at a fast pace, it is important to remain demanding and curious about new developments in one field whether that might be bioinformatic or statistics.
-* **Gender balance**: the community should be balanced as much as possible in terms of gender. More women were programmers 30 years ago than today although programming has never been more easy than now. [More info at Girl Develop It!](https://www.girldevelopit.com/)  
+* **Gender balance**: the community should be balanced as much as possible in terms of gender. More women were programmers 30 years ago than today. [More info at Girl Develop It!](https://www.girldevelopit.com/)  
 * **Democracy**: the process of decision making should be as transparent and democratic as possible. Every member should have one voice and decisions should be reached by consensus as much as possible.
 * **Respect**: everyone willing to participate is welcome, independently of age, background and ethnicity as long as that person abides by the core value of the Study Group & Data Clinic community.
 * **Empowering people through education and support**: an important goal of the community is to enable people rather than do the work for them. Thus, training and support! 
