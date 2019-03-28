@@ -13,6 +13,6 @@ Demo how to book a room: https://uva.mapiq.net/
 * Codefest: a hackathon of one day to develop scripts (qpcr-in-r), online applications (Shiny app for qPCR) or submit datasets to public repositories (NCBI SRA, MetaboLights).
 * R and Python curriculum: from zero to hero
 
-
-
-Mozilla Open Fellowship: Zsofia wants to apply. 
+## Mozilla Open Fellowship
+See who could apply.
+Deadline is April 8th but there is not so much writing... 
