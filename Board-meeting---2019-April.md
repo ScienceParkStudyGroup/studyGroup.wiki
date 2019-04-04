@@ -1,5 +1,9 @@
 # Agenda
 
+## Potential new board member
+Frans van der Kloet: research assistant at the Biosystems and Data Analysis group.  
+Stefania Astrologo: PhD student, Systems Biology.
+
 ## Contributing
 How can we improve [the CONTRIBUTING.md this guideline document](https://github.com/ScienceParkStudyGroup/studyGroup/blob/gh-pages/CONTRIBUTING.md) so someone knows how to contribute a one-hour session?
 
@@ -11,8 +15,14 @@ Demo how to book a room: https://uva.mapiq.net/
 
 ## New activities for the Study Group:
 * Codefest: a hackathon of one day to develop scripts (qpcr-in-r), online applications (Shiny app for qPCR) or submit datasets to public repositories (NCBI SRA, MetaboLights).
-* R and Python curriculum: from zero to hero
+* Carpentry workshops in September? 
+* R and Python curriculums: from zero to hero. 6 * 2h in October/November/December
 
 ## Mozilla Open Fellowship
-See who could apply.
-Deadline is April 8th but there is not so much writing... 
+See who has applied on April 8th.
+
+## New board meeting
+End of June? What for:
+- To welcome new board members
+- To confirm see what could be the next semester lesson topics.
+- To implement the new activities
