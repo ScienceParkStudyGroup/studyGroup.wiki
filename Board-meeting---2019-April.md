@@ -17,12 +17,15 @@ Demo how to book a room: https://uva.mapiq.net/
 * Codefest: a hackathon of one day to develop scripts (qpcr-in-r), online applications (Shiny app for qPCR) or submit datasets to public repositories (NCBI SRA, MetaboLights).
 * Carpentry workshops in September? 
 * R and Python curriculums: from zero to hero. 6 * 2h in October/November/December
+  * Modern R with tidyverse: https://b-rodrigues.github.io/modern_R/ 
+  * Hadley Wichkam: https://r4ds.had.co.nz/
 
 ## Mozilla Open Fellowship
 See who has applied on April 8th.
+(update) I did!
 
 ## New board meeting
 End of June? What for:
-- To welcome new board members
-- To confirm see what could be the next semester lesson topics.
+- To welcome new board members and introduce each other.
+- Suggest the next semester lesson topics.
 - To implement the new activities
