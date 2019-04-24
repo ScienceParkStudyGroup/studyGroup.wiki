@@ -29,3 +29,24 @@ End of June? What for:
 - To welcome new board members and introduce each other.
 - Suggest the next semester lesson topics.
 - To implement the new activities
+
+
+# minutes of the meeting 
+## Contributing
+We need identified a section for the host and the teacher: checklist similar to that of the Carpentries Foundation workshop:
+- who is the audience? how many people?
+
+## Advertisement
+Everyone was fine with it as it is now.
+
+## New activities
+Organising 4 Carpentry Workshop a year:
+1. Data Carpentry inspired workshop for R -> Sept/Oct
+2. Official Software Carpentry workshop (Python/Git/Shell) -> Oct/Nov
+3. Data Carpentry Genomics workshop -> Nov/Dec
+4. Other workshop:
+  - metagenomics?
+  - geospatial data
+
+
+
