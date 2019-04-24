@@ -40,13 +40,20 @@ We need identified a section for the host and the teacher: checklist similar to 
 Everyone was fine with it as it is now.
 
 ## New activities
-Organising 4 Carpentry Workshop a year:
+
+### Organising 4 Carpentry Workshops a year:
 1. Data Carpentry inspired workshop for R -> Sept/Oct
 2. Official Software Carpentry workshop (Python/Git/Shell) -> Oct/Nov
 3. Data Carpentry Genomics workshop -> Nov/Dec
 4. Other workshop:
   - metagenomics?
   - geospatial data
+
+### Coding sprint
+The first one on June 6th might be a little bit too close in terms of timing.  
+Yet, two ideas:
+- qPCR shiny app: Max van Hooren, Joachim Goehart, R expert from Utrecht, Gooitzen Zwanenburg (Age Smilde's group)
+- metagenomics (metabarcoding 16S rRNA) lesson development: Like Fokkens, Marc Galland, Sergio Arrendendo, Mattias de Hollander. 
 
 
 
