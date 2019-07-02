@@ -33,4 +33,3 @@ Contributors:
 - can lead one or two sessions a year.
 - can teach half a day at a Carpentry workshop but do not host or organize.
 - do not have to attend regular board meetings.
--
