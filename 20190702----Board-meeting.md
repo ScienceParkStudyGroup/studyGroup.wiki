@@ -41,9 +41,11 @@ Do we keep the one-hour sessions?
 - One-hour sessions are too short. They would prefer to have afternoon workshops. One afternoon workshop every two months. 
 
 ## Afternoon sessions
-- (Like - 2020) Generating documentation for Python (advanced/afternoon): 
+- (Like - 2020) Generating documentation for Python (advanced/afternoon).
 - (Like - 2020) Testing in programming (taught in Python): unit testing, defensive programming, etc.
-- (Frans & Marc & Benjamin) Hands-on experience 
+- (Frans & Marc & Benjamin - 2020) Hands-on experience on metabolomics. 
+- (Emiel & Zsofia & Marc & UvA Library- April 2020) Research Data Management.
+- ()
 
 ## Official Carpentry workshops
 * Self-organised October: R workshop (tidy/Rmarkdown/plotting etc.): Tijs (lead), Zsofia (lead), Marc (lead), Like (helper) + Huub (helper) 
