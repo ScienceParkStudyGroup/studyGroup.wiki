@@ -45,7 +45,9 @@ Do we keep the one-hour sessions?
 - (Like - 2020) Testing in programming (taught in Python): unit testing, defensive programming, etc.
 - (Frans & Marc & Benjamin - 2020) Hands-on experience on metabolomics. 
 - (Emiel & Zsofia & Marc & UvA Library- April 2020) Research Data Management.
-- ()
+- (SURFsara, Ander Astudillo - 2020): hands-on experience on HPC cluster usage.  
+- (Tijs & Marc & Frans - 2020): RNA-Seq workshop powered by Jupyter notebooks.
+
 
 ## Official Carpentry workshops
 * Self-organised October: R workshop (tidy/Rmarkdown/plotting etc.): Tijs (lead), Zsofia (lead), Marc (lead), Like (helper) + Huub (helper) 
