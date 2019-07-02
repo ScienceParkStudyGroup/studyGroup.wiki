@@ -46,7 +46,7 @@ Do we keep the one-hour sessions?
 - (Emiel & Zsofia & Marc & UvA Library- April 2020) Research Data Management.
 - (SURFsara, Ander Astudillo - 2020): hands-on experience on HPC cluster usage.  
 - (Tijs & Marc & Frans - 2020): RNA-Seq workshop powered by Jupyter notebooks.
-- (SURFsara - 2020): board member training on containers (Docker, Singularity). 
+- (eScience & SURFsara - 2020): board member training on containers (Docker, Singularity). 
 
 ## Official Carpentry workshops
 * Self-organized October: R workshop (tidy/Rmarkdown/plotting etc.): Tijs (lead), Zsofia (lead), Marc (lead), Like (helper) + Huub (helper) 
