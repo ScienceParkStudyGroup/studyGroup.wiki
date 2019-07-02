@@ -33,3 +33,20 @@ Contributors:
 - can lead one or two sessions a year.
 - can teach half a day at a Carpentry workshop but do not host or organize.
 - do not have to attend regular board meetings.
+
+
+# Minutes
+
+Do we keep the one-hour sessions?
+- One-hour sessions are too short. They would prefer to have afternoon workshops. One afternoon workshop every two months. 
+
+## Afternoon sessions
+- (Like - 2020) Generating documentation for Python (advanced/afternoon): 
+- (Like - 2020) Testing in programming (taught in Python): unit testing, defensive programming, etc.
+- (Frans & Marc & Benjamin) Hands-on experience 
+
+## Official Carpentry workshops
+* Self-organised October: R workshop (tidy/Rmarkdown/plotting etc.): Tijs (lead), Zsofia (lead), Marc (lead), Like (helper) + Huub (helper) 
+* Self-organised November: Software Carpentry (Shell/Python/Git) Like (lead), Frans (lead), Tijs (helper), Marc (helper).
+* December: Data Carpentry Genomics (Shell/NGS/Variant calling): Marc (lead), Like (lead), Andrea (lead, UMC), other instructors. 
+* February: Geospatial data visualisation workshop: Zsofia Koma (lead), Emiel (lead), Huub (helper), Tijs (helper), Emiel (helper), Marc (helper).
