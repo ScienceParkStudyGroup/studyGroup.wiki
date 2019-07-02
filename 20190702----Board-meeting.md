@@ -50,6 +50,6 @@ Do we keep the one-hour sessions?
 
 ## Official Carpentry workshops
 * Self-organized October: R workshop (tidy/Rmarkdown/plotting etc.): **Tijs (lead)**, **Zsofia (lead)**, **Marc (lead)**, Like (helper) + Huub (helper) 
-* Self-organised November: Software Carpentry (Shell/Python/Git) Like (lead), Frans (lead), Tijs (helper), Marc (helper).
+* Self-organised November: Software Carpentry (Shell/Python/Git) **Like (lead)**, **Frans (lead)**, Tijs (helper), Marc (helper).
 * December: Data Carpentry Genomics (Shell/NGS/Variant calling): **Marc (lead)**, **Like (lead)**, **Andrea (lead, UMC)**, other instructors. 
 * February: Geospatial data visualisation workshop: **Zsofia Koma (lead)**, **Emiel (lead)**, Huub (helper), Tijs (helper), Emiel (helper), Marc (helper).
