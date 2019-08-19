@@ -47,6 +47,7 @@ Do we keep the one-hour sessions?
 - (SURFsara, Ander Astudillo - 2020): hands-on experience on HPC cluster usage.  
 - (Tijs & Marc & Frans - 2020): RNA-Seq workshop powered by Jupyter notebooks.
 - (Frans, eScience & SURFsara - 2020): board member training on containers (Docker, Singularity). Size of images, etc.
+- (Marc? Tijs? - 2020): statistics with R and/or Python?. How to make common parametric and non-parametric tests.
 
 ## Official Carpentry workshops
 * Self-organized October: R workshop (tidy/Rmarkdown/plotting etc.): **Tijs (lead)**, **Zsofia (lead)**, **Marc (lead)**, Like (helper) + Huub (helper) 
