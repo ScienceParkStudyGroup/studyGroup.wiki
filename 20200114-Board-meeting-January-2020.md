@@ -15,6 +15,7 @@
 * Data Carpentry Geospatial data visualisation workshop: leads are Zsofia Koma and Emiel van Loon. , Huub (helper), Tijs (helper), Emiel (helper), Marc (helper).
 
 ### Advanced training sessions (for SG members in priority + open if desired)
+I've copy-pasted ideas we had before. Needs editing clearly too much in there...
 * (Like - 2020) Generating documentation for Python (advanced/afternoon).
 * (Like - 2020) Testing in programming (taught in Python): unit testing, defensive programming, etc.
 * (Frans & Marc & Benjamin - 2020) Hands-on experience on metabolomics.
@@ -25,7 +26,7 @@
 * (Marc? Tijs? - 2020): statistics with R and/or Python?. How to make common parametric and non-parametric tests.
 
 * (?) Docker containers: https://carpentries-incubator.github.io/docker-introduction/
-* (?) Good practices in Research Software: version control, testing, continuous integration,  
+* (?) Good practices in Research Software (mostly using Python as an example): version control, testing, continuous integration, reproducible environments (containers). Based on a SIB/ETHZ course : https://siscourses.ethz.ch/sib_workshop_best_practices/  
 
 There are dozens of more specific scientific programming lessons on the Carpentries community lesson page: https://carpentries.org/community-lessons/
 
