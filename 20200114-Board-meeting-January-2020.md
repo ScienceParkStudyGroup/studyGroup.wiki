@@ -7,9 +7,17 @@
 ## General announcements
 * Green Life Science cluster: Carpentries Foundation membership. 8k€/15k€ for 4/6 workshops organised by the Foundation per year + 6/15 instructors trained. Visit for more info: https://carpentries.org/membership/.
 * NWO: money for Digital Competency Centers. 
-* iRODS (data management tool) use cases coordinated by the Study Group.  
+* iRODS (data management tool) use cases coordinated by the Study Group. Nice demonstration of our utility?  
 
-## Future SG activities for this semester
+## Things to improve
+* Making sure the SG is cited in the acknowledgment section of publications.
+* A new website for www.scienceparkstudygroup.info
+  - Page with experts.
+  - A page listing the different lessons that we "offer".
+  - A page listing the different papers we helped with: by teaching better code, etc.  
+  
+
+## Future SG training activities for this semester
 
 ### Already planned
 * Data Carpentry Genomics workshop: leads/teachers are Tijs, Marc and Andrea (UMC). Other instructors from the NL? Helpers?
