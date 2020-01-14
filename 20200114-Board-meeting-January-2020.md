@@ -42,3 +42,18 @@ There are dozens of more specific scientific programming lessons on the Carpentr
 
 ## Training events
 * https://escience-academy.github.io/2020-02-11-Reproducible-and-Open-Research/
+
+## mini minutes
+Franka will be replaced by Joachim Goedhart (invite him on February 4th)
+Study Group activities could be aligned with PhD councils from both SILS and IBED: time management for academics, research data managemnent, etc. PhD retreats organised by graduate schools could be an option. 
+There is FNWI money credited at SURFsara for computational related matters. 
+
+Planned activities
+DC Genomics: April 6th. >> Marc, Tijs, Matthias?
+DC Geospatial: mid march >> Zsofia, Stacy, Bart (PhD student) and an instructor from the NL. 
+QIIME workshop in May 2020.
+
+Expert training workshops
+Docker/Singularity containers: self study altogether. Marc will set up the workshop website, Tijs has booked a room wednesday march 4 13:00 to 17:00 B0.208.
+Good practices in programming: unit testing, etc. Stacy will book a room between May 11 and May 15. An expert could be invited to lead this workshop. From 14 to 18.00
+
